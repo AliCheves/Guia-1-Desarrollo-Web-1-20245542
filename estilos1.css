@@ -1,0 +1,32 @@
+/* Estilos movidos desde estilos_embebidos.html */
+
+body {
+    background-color: lightblue;
+}
+
+.container {
+    font-size: 20px;
+}
+
+h2 {
+    text-decoration: underline;
+    color: white;
+}
+
+.paragraph1 {
+    color: navy;
+    font-weight: bold;
+}
+
+.paragraph2 {
+    text-transform: uppercase;
+    text-align: justify;
+}
+
+.paragraph3 {
+    font-size: 12px;
+}
+
+.italic {
+    font-style: italic;
+}

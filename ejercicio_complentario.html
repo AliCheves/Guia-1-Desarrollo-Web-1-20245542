@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Boys - Serie</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #111827;
+            color: white;
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+        }
+
+        nav {
+            background-color: #000000;
+            padding: 1rem 1.5rem;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-title {
+            color: #dc2626;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #ef4444;
+        }
+
+        .hero {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://pandacinematico.com/wp-content/uploads/2020/11/the-boys-featured-image-big.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 5rem 0;
+            text-align: center;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+            color: #dc2626;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            max-width: 32rem;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            background-color: #dc2626;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #b91c1c;
+            transform: translateY(-2px);
+        }
+
+        section {
+            padding: 4rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .container-narrow {
+            max-width: 56rem;
+            margin: 0 auto;
+        }
+
+        h2 {
+            font-size: 1.875rem;
+            font-weight: bold;
+            margin-bottom: 2rem;
+            text-align: center;
+            color: #dc2626;
+        }
+
+        .personajes h2 {
+            margin-bottom: 3rem;
+        }
+
+        p {
+            font-size: 1.125rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .personajes {
+            background-color: #111827;
+        }
+
+        .personajes-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .personajes-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .personajes-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .personaje-card {
+            background-color: #1f2937;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        .personaje-card img {
+            width: 100%;
+            height: 12rem;
+            object-fit: cover;
+            border-radius: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .personaje-card h3 {
+            font-size: 1.25rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: #ef4444;
+            text-align: center;
+        }
+
+        .temporadas-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .temporada-card {
+            background-color: #1f2937;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+        }
+
+        .temporada-card h3 {
+            font-size: 1.25rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: #ef4444;
+        }
+
+        footer {
+            background-color: #000000;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-container p:first-child {
+            color: #9ca3af;
+        }
+
+        .footer-container p:last-child {
+            color: #6b7280;
+            margin-top: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <h1 class="nav-title">THE BOYS</h1>
+            <div class="nav-links">
+                <a href="#sinopsis">Sinopsis</a>
+                <a href="#personajes">Personajes</a>
+                <a href="#temporadas">Temporadas</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-container">
+            <h1>THE BOYS</h1>
+            <p>Cuando los superhéroes abusan de sus poderes, un grupo de vigilantes busca justicia.</p>
+            <a href="#sinopsis" class="btn">Ver más</a>
+        </div>
+    </section>
+
+    <section id="sinopsis">
+        <div class="container-narrow">
+            <h2>SINOPSIS</h2>
+            <p>The Boys es una serie de televisión estadounidense basada en el cómic homónimo de Garth Ennis y Darick Robertson. La serie sigue a un grupo de vigilantes que luchan contra superhéroes corruptos que abusan de sus poderes en lugar de proteger a la gente.</p>
+            <p>En un mundo donde los superhéroes son celebridades adoradas por el público y trabajan para la poderosa corporación Vought International, un grupo de personas comunes, conocidos como "The Boys", decide hacer justicia por su cuenta.</p>
+        </div>
+    </section>
+
+    <section id="personajes" class="personajes">
+        <div class="container">
+            <h2>PERSONAJES PRINCIPALES</h2>
+            <div class="personajes-grid">
+                <div class="personaje-card">
+                    <img src="https://i.blogs.es/9a8920/butcher/500_333.webp" alt="Billy Butcher">
+                    <h3>Billy Butcher</h3>
+                </div>
+                
+                <div class="personaje-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAph66csDDoWKWY63CdqCrpCiJRgduFoROxQ&s" alt="Homelander">
+                    <h3>Homelander</h3>
+                </div>
+                
+                <div class="personaje-card">
+                    <img src="https://hips.hearstapps.com/hmg-prod/images/the-boys-season-3-jack-quaid-hughie-jpg-1657191639.jpg?crop=0.353xw:0.533xh;0.291xw,0.113xh&resize=1200:*" alt="Hughie Campbell">
+                    <h3>Hughie Campbell</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="temporadas">
+        <div class="container-narrow">
+            <h2>TEMPORADAS</h2>
+            <div class="temporadas-list">
+                <div class="temporada-card">
+                    <h3>Temporada 1 (2019)</h3>
+                    <p>8 episodios que presentan el conflicto entre The Boys y los Siete.</p>
+                </div>
+                <div class="temporada-card">
+                    <h3>Temporada 2 (2020)</h3>
+                    <p>8 episodios donde el conflicto escala y se introduce a Stormfront.</p>
+                </div>
+                <div class="temporada-card">
+                    <h3>Temporada 3 (2022)</h3>
+                    <p>8 episodios que exploran el pasado de Soldier Boy y su relación con Homelander.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <p>© 2023 The Boys - Serie de TV. Todos los derechos reservados.</p>
+            <p>Desarrollado para Desarrollo Web 1 por 20245542</p>
+        </div>
+    </footer>
+</body>
+</html>
